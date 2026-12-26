@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts outside the screens: Android notifications, short messages and reasons of failed transfers. -->
+<resources>
+    <string name="core_channel_connection">Connection</string>
+    <string name="core_channel_terminals">Terminals</string>
+    <string name="core_channel_files">Files</string>
+
+    <string name="core_connected">Connected to %1$s</string>
+    <string name="core_looking">Looking for %1$s</string>
+    <string name="core_no_wifi">Not on Wi-Fi</string>
+    <string name="core_not_trusted">%1$s no longer knows this phone. Pair again.</string>
+    <string name="core_wrong_version">Linkable on %1$s has a different version. Update both.</string>
+
+    <string name="core_sending_one">Sending %1$s to %2$s</string>
+    <plurals name="core_sending">
+        <item quantity="one">Sending %1$d file to %2$s</item>
+        <item quantity="other">Sending %1$d files to %2$s</item>
+    </plurals>
+    <plurals name="core_sending_first">
+        <item quantity="one">Sending the first file to %2$s</item>
+        <item quantity="other">Sending the first %1$d files to %2$s</item>
+    </plurals>
+    <string name="core_waiting_for">Continues when %1$s is connected</string>
+    <string name="core_not_sent">%1$s wasn\'t sent</string>
+    <string name="core_cancel">Cancel</string>
+    <string name="core_received_one">%1$s from %2$s</string>
+    <plurals name="core_received">
+        <item quantity="one">%1$d file from %2$s</item>
+        <item quantity="other">%1$d files from %2$s</item>
+    </plurals>
+
+    <string name="core_terminal">Terminal</string>
+    <string name="core_your_pc">your PC</string>
+
+    <string name="core_pair_first">Pair a PC first</string>
+    <string name="core_too_many_pcs">Too many paired PCs. Forget one first.</string>
+    <string name="core_not_connected">Not connected to %1$s</string>
+    <string name="core_remove_there">Remove this phone on %1$s too.</string>
+    <string name="core_removed_by_pc">%1$s removed this phone.</string>
+    <string name="core_alert_other_pc">That terminal is on %1$s. Switch to it in PC and settings.</string>
+    <string name="core_cant_open">No app can open this file</string>
+    <string name="core_cant_read">Couldn\'t read %1$s</string>
+    <string name="core_only_files">Only files can be sent to the PC</string>
+    <string name="core_cant_save">Couldn\'t save. Is this phone\'s storage full?</string>
+
+    <string name="core_problem_damaged">The file arrived damaged. Try again.</string>
+    <string name="core_problem_size">The file changed while it was being sent. Try again.</string>
+    <string name="core_problem_phone_full">Not enough space on this phone</string>
+    <string name="core_problem_phone_disk">Couldn\'t save the file on this phone</string>
+    <string name="core_problem_pc_disk">%1$s couldn\'t save it. Is its disk full?</string>
+    <string name="core_problem_source">Couldn\'t read this file any more. Choose it again.</string>
+    <string name="core_problem_refused">%1$s doesn\'t accept files from this phone.</string>
+    <string name="core_problem_gone">%1$s no longer offers this file.</string>
+    <string name="core_problem_answer">%1$s gave an answer Linkable doesn\'t understand. Update both.</string>
+</resources>

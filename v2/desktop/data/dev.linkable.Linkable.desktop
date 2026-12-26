@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Linkable
+Comment=Terminals, files and notifications between this PC and your phone
+Exec=linkable-app
+Icon=dev.linkable.Linkable
+Terminal=false
+StartupNotify=true
+Categories=Network;
+Keywords=phone;android;terminal;notifications;file;transfer;
+X-GNOME-UsesNotifications=true

@@ -1,0 +1,23 @@
+[package]
+name = "lk-term"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+lk-proto.workspace = true
+alacritty_terminal = { version = "0.26", default-features = false }
+base64.workspace = true
+libc = "0.2"
+serde.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[features]
+# A terminal and a phone for end-to-end tests. Never part of the program.
+testing = []
+
+[lints]
+workspace = true

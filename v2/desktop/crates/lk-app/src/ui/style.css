@@ -1,0 +1,94 @@
+/* Only what docs/DESIGN.md 7 adds to Adwaita: the accent, the signal dot and the slab. */
+
+:root {
+  --accent-bg-color: #12615C;
+  --accent-fg-color: #ffffff;
+  --accent-color: #12615C;
+  --signal-ink: #7A5200;
+  --slab-line: transparent;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent-bg-color: #1C7D76;
+    --accent-color: #83D0C5;
+    --signal-ink: #FFC24D;
+    --slab-line: #2C3D3A;
+  }
+}
+
+/* The slab is the same in light and dark mode. */
+.slab {
+  background: #0B1312;
+  color: #DCE5E2;
+  border: 1px solid var(--slab-line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-family: "Adwaita Mono", monospace;
+}
+
+.slab .dim { color: #8FA39E; }
+
+/* In em, so that it grows with the text. 9 × 18 px at the normal text size. */
+.slab .cursor {
+  background: #FFC24D;
+  min-width: 0.6em;
+  min-height: 1.2em;
+}
+
+.slab:focus-visible { outline: 2px solid #FFC24D; outline-offset: 2px; }
+
+.slab.code {
+  font-size: min(2.72em, 68px); /* 40 px at the normal text size; 68 px still fits a window of 360 */
+  padding: 10px 0;
+}
+
+@media (prefers-contrast: more) {
+  .slab { border-color: currentColor; }
+}
+
+.signal-dot {
+  background: #FFC24D;
+  border-radius: 99px;
+  min-width: 9px;
+  min-height: 9px;
+  box-shadow: 0 0 0 1px alpha(#7A5200, .7);
+}
+
+/* Monospace means: this exists on the PC, letter for letter. */
+row.terminal .title .title { font-family: "Adwaita Mono", monospace; }
+
+row.terminal.needs-you .title .subtitle {
+  color: var(--signal-ink);
+  opacity: 1;
+}
+
+.direction { font-size: 1.3em; }
+
+.missing-icon { opacity: 0.5; }
+
+.numeric-text { font-feature-settings: "tnum"; }
+
+/* The last known state while the service restarts. */
+.stale { opacity: 0.5; }
+
+.drop-hint {
+  margin: 6px;
+  border: 2px solid var(--accent-color);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--window-bg-color) 94%, transparent);
+}
+
+.reply-field {
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+.reply-field, .reply-field text { caret-color: var(--accent-color); }
+.reply-field textview, .reply-field textview text { background: none; }
+
+.reply-field:focus-within {
+  outline: 2px solid color-mix(in srgb, var(--accent-color) 60%, transparent);
+  outline-offset: -2px;
+}

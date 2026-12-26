@@ -1,0 +1,28 @@
+[Unit]
+Description=Linkable, the connection to your phone
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=notify
+ExecSearchPath=%h/.local/bin:/usr/local/bin:/usr/bin
+ExecStart=linkable daemon
+Restart=on-failure
+RestartSec=2s
+TimeoutStopSec=10s
+LimitNOFILE=4096
+UMask=0077
+
+# Nothing here hides files: the user may send any file they can read, also from /tmp and from drives plugged in later.
+NoNewPrivileges=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+
+[Install]
+WantedBy=default.target

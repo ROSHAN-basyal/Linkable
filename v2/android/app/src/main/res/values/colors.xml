@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only what Android needs outside Compose. The palette lives in ui/theme/Color.kt. -->
+    <color name="petrol_seed">#12615C</color>
+    <color name="ground">#F3F7F5</color>
+</resources>

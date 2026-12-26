@@ -1,0 +1,29 @@
+[package]
+name = "lk-testphone"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+base64.workspace = true
+lk-proto.workspace = true
+libc = "0.2"
+nix = { version = "0.30", features = ["net", "socket"] }
+rcgen = { version = "0.14", default-features = false, features = ["crypto", "ring"] }
+ring = "0.17"
+rustls = { version = "0.23", default-features = false, features = ["std", "ring", "tls12"] }
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile.workspace = true
+tokio.workspace = true
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# The daemon uses this crate in its own tests too. Cargo allows such a circle for tests.
+lk-daemon.workspace = true

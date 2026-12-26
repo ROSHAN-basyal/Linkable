@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Linkable</title>
+  <!-- A PC and a phone as two links of one chain; the text cursor sits where they meet.
+       The gaps are real breaks in the strands, so the same paths work in one colour. -->
+  <rect x="12" y="16" width="104" height="102" rx="24" fill="#0A3E3A"/>
+  <rect x="12" y="12" width="104" height="102" rx="24" fill="#12615C"/>
+  <g fill="none" stroke-width="8">
+    <path stroke="#8FD3C8" d="M79 42H70a8 8 0 0 0-8 8v42a8 8 0 0 0 8 8h26a8 8 0 0 0 8-8V50a8 8 0 0 0-8-8h-3"/>
+    <path stroke="#EDF5F2" d="M55 73H32a8 8 0 0 1-8-8V35a8 8 0 0 1 8-8h46a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8h-9"/>
+  </g>
+  <rect x="70" y="50" width="8" height="15" fill="#FFC24D"/>
+</svg>

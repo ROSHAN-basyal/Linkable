@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Linkable</string>
+
+    <!-- Used in several places -->
+    <string name="allow">Allow</string>
+    <string name="allowed">Allowed</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="agent_question">Question from your PC</string>
+    <string name="agent_your_answer">Your answer</string>
+    <string name="agent_send_answer">Send answer</string>
+    <string name="agent_answer_too_long">Your answer is too long.</string>
+    <string name="close">Close</string>
+    <string name="continue_">Continue</string>
+    <string name="later">Later</string>
+    <string name="copy">Copy</string>
+    <string name="open">Open</string>
+    <string name="retry">Retry</string>
+    <string name="try_again">Try again</string>
+    <string name="your_pc">your PC</string>
+
+    <!-- Places -->
+    <string name="terminals">Terminals</string>
+    <string name="files">Files</string>
+    <string name="notifications">Notifications</string>
+    <string name="pc_and_settings">PC and settings</string>
+    <string name="open_pc_page">Open PC and settings</string>
+    <plurals name="terminals_need_you">
+        <item quantity="one">%d terminal needs you</item>
+        <item quantity="other">%d terminals need you</item>
+    </plurals>
+
+    <!-- Connection -->
+    <string name="state_connected">Connected</string>
+    <string name="state_connecting">Connecting…</string>
+    <string name="state_no_wifi">Not on Wi-Fi</string>
+    <string name="state_offline">Not connected</string>
+    <string name="state_no_pc">No PC yet</string>
+    <string name="connecting_to">Connecting to %1$s…</string>
+    <!-- The reason in one piece, and the same split into a heading and what to do about it -->
+    <string name="offline_no_wifi">Not on Wi-Fi. Join the same network as %1$s.</string>
+    <string name="offline_no_wifi_title">Not on Wi-Fi</string>
+    <string name="offline_no_wifi_help">Join the same network as %1$s.</string>
+    <string name="offline_not_found">Can’t find %1$s. Is it awake and on this Wi-Fi?</string>
+    <string name="offline_not_found_title">Can’t find %1$s</string>
+    <string name="offline_not_found_help">Is it awake and on this Wi-Fi?</string>
+    <string name="offline_not_trusted">%1$s no longer knows this phone.</string>
+    <string name="offline_not_trusted_title">%1$s no longer knows this phone</string>
+    <string name="offline_version">Linkable on %1$s has a different version. Update both.</string>
+    <string name="offline_version_title">Linkable on %1$s has a different version</string>
+    <string name="offline_version_help">Update it on the phone and on the PC.</string>
+    <string name="offline_failed">Couldn’t connect to %1$s.</string>
+    <string name="offline_failed_title">Couldn’t connect to %1$s</string>
+    <string name="wifi_settings">Wi-Fi settings</string>
+    <string name="pair_again">Pair again</string>
+
+    <!-- Terminals -->
+    <string name="no_terminals">No terminals yet</string>
+    <string name="no_terminals_help">Type this in a terminal on %1$s.\nIt shows up here and stays open there.</string>
+    <string name="terminals_off">Terminals are off</string>
+    <string name="terminals_off_help">Open Linkable on %1$s and turn on Terminals for this phone.</string>
+    <string name="terminal_not_allowed_short">%1$s doesn’t share this terminal with the phone.</string>
+    <string name="terminal_needs_you">needs you</string>
+    <string name="terminal_running">running</string>
+    <string name="opening">Opening…</string>
+    <string name="fit_to_phone">Fit to phone</string>
+    <string name="actual_size">Actual size</string>
+    <string name="ended">Ended</string>
+    <string name="ended_with">Ended with code %1$d</string>
+    <string name="terminal_menu">Terminal menu</string>
+    <string name="text_size">Text size</string>
+    <string name="smaller">Smaller</string>
+    <string name="larger">Larger</string>
+    <string name="end_terminal">End terminal</string>
+    <string name="end_title">End this terminal?</string>
+    <string name="end_text">%1$s in %2$s will be stopped.</string>
+    <string name="end_text_one">%1$s will be stopped.</string>
+    <string name="end">End</string>
+    <plurals name="paste_lines">
+        <item quantity="one">Paste %d line?</item>
+        <item quantity="other">Paste %d lines?</item>
+    </plurals>
+    <string name="paste_lines_text">Each line runs as soon as it is pasted.</string>
+    <string name="link_title">Open this link?</string>
+
+    <!-- Keys, as a screen reader says them -->
+    <string name="key_escape">Escape</string>
+    <string name="key_tab">Tab</string>
+    <string name="key_ctrl">Control</string>
+    <string name="ctrl_off">off</string>
+    <string name="ctrl_once">on for the next key</string>
+    <string name="ctrl_locked">locked</string>
+    <string name="key_left">Left</string>
+    <string name="key_up">Up</string>
+    <string name="key_down">Down</string>
+    <string name="key_right">Right</string>
+    <string name="key_interrupt">Control C, stop</string>
+    <string name="key_shift_tab">Shift Tab</string>
+    <string name="key_paste">Paste</string>
+    <string name="key_enter">Enter</string>
+    <string name="key_pipe">Pipe</string>
+    <string name="key_tilde">Tilde</string>
+    <string name="key_slash">Slash</string>
+    <string name="key_dash">Dash</string>
+
+    <!-- Files -->
+    <string name="files_empty">Files you send or receive show up here.\nYou can also use Share in any app.</string>
+    <string name="files_off">Files are off</string>
+    <string name="files_off_help">Open Linkable on %1$s and turn on Files for this phone.</string>
+    <string name="send_files">Send files</string>
+    <string name="to_pc">To %1$s</string>
+    <string name="from_pc">From %1$s</string>
+    <string name="sent_to_pc">On %1$s</string>
+    <string name="amount_of">%1$s of %2$s</string>
+    <string name="per_second">%1$s/s</string>
+    <plurals name="seconds_left">
+        <item quantity="one">%d s left</item>
+        <item quantity="other">%d s left</item>
+    </plurals>
+    <plurals name="minutes_left">
+        <item quantity="one">%d min left</item>
+        <item quantity="other">%d min left</item>
+    </plurals>
+    <string name="over_an_hour_left">over an hour left</string>
+    <string name="waiting">Waiting</string>
+    <string name="continues_when_connected">Continues when connected</string>
+    <string name="transfer_failed">Didn’t arrive</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="cancel_file">Cancel %1$s</string>
+    <string name="clear_finished">Clear finished</string>
+
+    <!-- Notifications -->
+    <string name="show_on_pc">Show on %1$s</string>
+    <string name="tell_me_terminal">Tell me when a terminal needs me</string>
+    <string name="apps">Apps</string>
+    <string name="apps_empty">Apps appear here after their first notification.</string>
+    <string name="search_apps">Search</string>
+    <string name="clear_search">Clear search</string>
+    <string name="no_app_found">No app called “%1$s”</string>
+
+    <!-- PC and settings -->
+    <string name="use">Use</string>
+    <string name="not_in_use">Not in use</string>
+    <string name="pair_another">Pair another PC</string>
+    <string name="forget">Forget</string>
+    <string name="forget_title">Forget %1$s?</string>
+    <string name="forget_text">You will have to pair again.</string>
+    <string name="this_phone">This phone</string>
+    <string name="ask_access_short">Show this phone’s notifications on the PC</string>
+    <string name="all_allowed">Everything is allowed.</string>
+    <string name="licences">Open-source licences</string>
+    <string name="version">Linkable %1$s</string>
+
+    <!-- Pairing -->
+    <string name="pair">Pair</string>
+    <string name="pair_title">Connect to your PC</string>
+    <string name="pair_intro">Type this in a terminal on the PC:</string>
+    <string name="pair_alternative">Or open Linkable there and choose Add phone. Then pick the PC here.</string>
+    <string name="looking">Looking on this Wi-Fi…</string>
+    <string name="looking_long">Nothing found yet. The PC has to be awake and on the same Wi-Fi.</string>
+    <string name="choose_pc">Choose your PC</string>
+    <string name="not_open_for_pairing">Not open for pairing</string>
+    <string name="enter_address">Enter an address</string>
+    <string name="address_title">PC address</string>
+    <string name="address_help">“linkable pair” shows the address on the PC.</string>
+    <string name="address_example">for example 192.168.1.5</string>
+    <string name="connect">Connect</string>
+    <string name="pairing_with">Asking %1$s…</string>
+    <string name="compare_title">Same number on %1$s?</string>
+    <string name="yes_same">Yes, same</string>
+    <string name="no">No</string>
+    <string name="confirm_on_pc">Now confirm on %1$s</string>
+    <string name="confirm_help">It asks there for the same number.</string>
+    <string name="connected_to">Connected to %1$s</string>
+    <string name="optional_asks">Android needs your OK for these. You can change them later.</string>
+    <string name="ask_access">Show this phone’s notifications on %1$s</string>
+    <string name="not_paired">Not connected</string>
+    <string name="pair_not_open">Pairing isn’t open on the PC. Type this in a terminal there:</string>
+    <string name="pair_busy">The PC is pairing with another phone.</string>
+    <string name="pair_declined">The numbers didn’t match, so nothing was connected.</string>
+    <string name="pair_timed_out">That took too long.</string>
+    <string name="pair_unreachable">Can’t reach the PC. Are both on the same Wi-Fi?</string>
+    <string name="pair_version">Linkable on the PC has a different version. Update both.</string>
+    <string name="pair_failed">Something went wrong. Nothing was connected.</string>
+</resources>

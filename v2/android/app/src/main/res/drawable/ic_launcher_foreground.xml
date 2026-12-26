@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- docs/design/icon.svg, scaled into the safe area. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.62"
+        android:scaleY="0.62"
+        android:translateX="14.32"
+        android:translateY="14.63">
+        <path
+            android:pathData="M79,42h-9a8,8 0 0 0 -8,8v42a8,8 0 0 0 8,8h26a8,8 0 0 0 8,-8v-42a8,8 0 0 0 -8,-8h-3"
+            android:strokeColor="#8FD3C8"
+            android:strokeWidth="8" />
+        <path
+            android:pathData="M55,73h-23a8,8 0 0 1 -8,-8v-30a8,8 0 0 1 8,-8h46a8,8 0 0 1 8,8v30a8,8 0 0 1 -8,8h-9"
+            android:strokeColor="#EDF5F2"
+            android:strokeWidth="8" />
+        <path
+            android:fillColor="#FFC24D"
+            android:pathData="M70,50h8v15h-8z" />
+    </group>
+</vector>

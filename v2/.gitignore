@@ -1,0 +1,10 @@
+target/
+.gradle/
+build/
+local.properties
+*.apk
+*.keystore
+keystore.properties
+.kotlin/
+.idea/
+__pycache__/

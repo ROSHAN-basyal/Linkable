@@ -1,0 +1,406 @@
+{
+ "pairing": [
+  {
+   "spki_phone": "18e61b34cb377212e7bb09da96620c80a8a6e26192dc8b23aebe3ac08ebe9559",
+   "spki_pc": "e958b5ba2dcbac568d11007a408a5771dbfbe26974b72d52a4abfab8d47232e4",
+   "phone_nonce": "ac9f81c254e8983328eb10f7197c0e278835153523aea47e441de26e5a715eca",
+   "pc_nonce": "a83d2f5a1ed42e6efc1bdc0ddd995e7e0fcf9cc977a72f697b4a689189a865e2",
+   "commit": "f4981ae3ee13c0d265a697e3838cc8169a313cfe837a6076a90b10f3b653ade5",
+   "code": "895151"
+  },
+  {
+   "spki_phone": "ef17c3945cd467c66b06f84178ed7c88af5d73e0586d257d97f119da323c6d7e",
+   "spki_pc": "d2da5558946d7859798ec3b681c8bc4d56cef37f2187e79b4a9717ef2a23ec7d",
+   "phone_nonce": "4b8fc25a32d1eb8944699da659f9ab8002f64e0377b7faa4656b2e3e8da03e31",
+   "pc_nonce": "08da5f1e2111e257dd858d805075bbc012b0a2ba79d7af2d16fa756ac556405d",
+   "commit": "6466d6eb4116c66a489f49b64b67e78689a602a5a8385d10c745dfaaf1d8baac",
+   "code": "969008"
+  },
+  {
+   "spki_phone": "fd78435566fe85e620bd2909a051fce21335e8c5df4c9a4a0211c9efb99c25c9",
+   "spki_pc": "5a2701cf49330e0136d60aa7e5161280c1c43d4e66da9c642dce16fe11ad067a",
+   "phone_nonce": "32d9c8cc1613cbe61b6cd6a618f35d0bab682a5d027a371d0d00ebb52448dbc9",
+   "pc_nonce": "00011d1e1d4852bb56e72bb0dbbb7d6cc3ef13cc280873299ab48685dec93fc6",
+   "commit": "583ab6a27b6d4f53806d84a095d610d73a28eb074cbe66dd84cc1d0e1b78e825",
+   "code": "033576"
+  },
+  {
+   "spki_phone": "d14537d703531477a13e3582373e66dcc3266b48241e0e61f5d832354639b099",
+   "spki_pc": "38275435bb61965c1242c40d4f47e94734fcf52424d01310e72cddd4fbb81ec9",
+   "phone_nonce": "820ed8425049f70850f33118b37dbdf1bf939189b1be67c9aa4e7948e5c562cc",
+   "pc_nonce": "0699d57730186cc4a07685a019186dd80b280e8a2d3904d45f8e48dfa3819117",
+   "commit": "f18d440cb27bcdce5c7f2690f6b2cc9d87f18ccd76605a6fdbd6255b64c68b3a",
+   "code": "133941"
+  },
+  {
+   "spki_phone": "d35b73b2fafe0f75498f01d11f2a9a078803e640c1d1abb273711d272a76ce42",
+   "spki_pc": "60c2379f56c9e107ceb985d6e7c22795fd887da1ff281cbc53139a3c1a604e65",
+   "phone_nonce": "94a55fcafe2338561f5655b8ed9b2b4b946ace2781ab479bb8f13242c30588ae",
+   "pc_nonce": "536053bb988fbac40f9bd7beb5b43823a30ff58594c5ac680898b88b7268477b",
+   "commit": "2f1cb1987b8de8aa126d22242790deacb584236dd0ed3348fca438a1fd454b52",
+   "code": "000886"
+  }
+ ],
+ "file_names": [
+  {
+   "raw": "photo.jpg",
+   "safe": "photo.jpg"
+  },
+  {
+   "raw": "../../etc/passwd",
+   "safe": "passwd"
+  },
+  {
+   "raw": "/abs/path/a.txt",
+   "safe": "a.txt"
+  },
+  {
+   "raw": "..\\..\\win.exe",
+   "safe": "win.exe"
+  },
+  {
+   "raw": ".bashrc",
+   "safe": "bashrc"
+  },
+  {
+   "raw": "...",
+   "safe": "file"
+  },
+  {
+   "raw": "",
+   "safe": "file"
+  },
+  {
+   "raw": "a\u0000b\nc.txt",
+   "safe": "abc.txt"
+  },
+  {
+   "raw": "report‮txt.exe",
+   "safe": "reporttxt.exe"
+  },
+  {
+   "raw": "dir/",
+   "safe": "file"
+  },
+  {
+   "raw": "  spaced name .pdf  ",
+   "safe": "spaced name .pdf"
+  },
+  {
+   "raw": "नमस्ते.txt",
+   "safe": "नमस्ते.txt"
+  },
+  {
+   "raw": "trailing. . ",
+   "safe": "trailing"
+  }
+ ],
+ "messages": {
+  "hello": [
+   {
+    "t": "hello",
+    "v": 2,
+    "role": "pair",
+    "name": "Pixel 8",
+    "app": "2.0.0"
+   },
+   {
+    "t": "hello",
+    "v": 2,
+    "role": "control",
+    "name": "Pixel 8",
+    "app": "2.0.0"
+   },
+   {
+    "t": "hello",
+    "v": 2,
+    "role": "term",
+    "name": "Pixel 8",
+    "app": "2.0.0"
+   },
+   {
+    "t": "hello",
+    "v": 2,
+    "role": "file",
+    "name": "Pixel 8",
+    "app": "2.0.0"
+   }
+  ],
+  "welcome": [
+   {
+    "t": "welcome",
+    "v": 2,
+    "name": "my-laptop",
+    "app": "2.0.0"
+   },
+   {
+    "t": "error",
+    "code": "not_paired",
+    "message": "Pair this phone first."
+   }
+  ],
+  "pair": [
+   {
+    "t": "pair_commit",
+    "commit": "AAAA"
+   },
+   {
+    "t": "pair_nonce",
+    "nonce": "AAAA"
+   },
+   {
+    "t": "pair_reveal",
+    "nonce": "AAAA"
+   },
+   {
+    "t": "pair_confirm"
+   },
+   {
+    "t": "pair_cancel"
+   },
+   {
+    "t": "pair_done"
+   }
+  ],
+  "control": [
+   {
+    "t": "ping",
+    "n": 1
+   },
+   {
+    "t": "pong",
+    "n": 1
+   },
+   {
+    "t": "bye"
+   },
+   {
+    "t": "unpair"
+   },
+   {
+    "t": "perms",
+    "notifications": true,
+    "files": true,
+    "terminals": false
+   },
+   {
+    "t": "icons_have",
+    "hashes": [
+     "ab"
+    ]
+   },
+   {
+    "t": "terms",
+    "list": [
+     {
+      "id": "k3f9x2",
+      "title": "Linkable-v2 · claude",
+      "cwd": "/home/me/Linkable-v2",
+      "program": "claude",
+      "kind": "ai",
+      "created": 1767000000000,
+      "cols": 160,
+      "rows": 45,
+      "pc_open": true,
+      "busy": true,
+      "attention": false,
+      "dark": true
+     }
+    ]
+   },
+   {
+    "t": "terms",
+    "list": []
+   },
+   {
+    "t": "notif_ack",
+    "seq": 17
+   },
+   {
+    "t": "notif_reply",
+    "req": 5,
+    "key": "0|com.whatsapp|1|null|10",
+    "action": "0",
+    "text": "On my way"
+   },
+   {
+    "t": "term_alert",
+    "id": "a81",
+    "term": "k3f9x2",
+    "kind": "needs_input",
+    "title": "Claude needs you",
+    "body": "Linkable-v2",
+    "time": 1767000000000
+   },
+   {
+    "t": "term_alert_clear",
+    "term": "k3f9x2"
+   },
+   {
+    "t": "file_offer",
+    "id": "f1",
+    "name": "a.pdf",
+    "size": 123,
+    "mime": "application/pdf",
+    "mtime": 1767000000000
+   },
+   {
+    "t": "notif_post",
+    "seq": 17,
+    "key": "0|com.whatsapp|1|null|10",
+    "app": "WhatsApp",
+    "package": "com.whatsapp",
+    "title": "Mom",
+    "conversation": null,
+    "text": "Are you home?",
+    "time": 1767000000000,
+    "popup": true,
+    "reply": "0",
+    "icon": "ab",
+    "icon_png": null
+   },
+   {
+    "t": "notif_remove",
+    "key": "0|com.whatsapp|1|null|10"
+   },
+   {
+    "t": "notif_reply_result",
+    "req": 5,
+    "ok": true,
+    "error": null
+   },
+   {
+    "t": "term_alert_ack",
+    "id": "a81"
+   },
+   {
+    "t": "term_end",
+    "term": "k3f9x2"
+   },
+   {
+    "t": "file_cancel",
+    "id": "f1"
+   }
+  ],
+  "attach": [
+   {
+    "t": "attach",
+    "term": "k3f9x2",
+    "cols": 48,
+    "rows": 30
+   }
+  ],
+  "to_host": [
+   {
+    "t": "attach",
+    "viewer": "phone",
+    "cols": 48,
+    "rows": 30
+   },
+   {
+    "t": "resize",
+    "cols": 48,
+    "rows": 20
+   },
+   {
+    "t": "take"
+   },
+   {
+    "t": "release"
+   },
+   {
+    "t": "end"
+   }
+  ],
+  "from_host": [
+   {
+    "t": "size",
+    "cols": 48,
+    "rows": 30,
+    "owner": "you"
+   },
+   {
+    "t": "meta",
+    "id": "k3f9x2",
+    "title": "Linkable-v2 · claude",
+    "cwd": "/home/me/Linkable-v2",
+    "program": "claude",
+    "kind": "ai",
+    "created": 1767000000000,
+    "cols": 160,
+    "rows": 45,
+    "pc_open": true,
+    "busy": true,
+    "attention": false,
+    "pc_typed_ago_ms": 1200,
+    "dark": null
+   },
+   {
+    "t": "alert",
+    "kind": "finished",
+    "title": "make finished",
+    "body": "Linkable-v2",
+    "time": 1767000000000
+   },
+   {
+    "t": "alert_clear"
+   },
+   {
+    "t": "exit",
+    "code": 0
+   }
+  ],
+  "file": [
+   {
+    "t": "file_push",
+    "id": "f2",
+    "name": "IMG_1.jpg",
+    "size": 12345,
+    "mime": "image/jpeg",
+    "mtime": 1767000000000
+   },
+   {
+    "t": "file_push",
+    "id": "f3",
+    "name": "x",
+    "size": null,
+    "mime": "image/jpeg",
+    "mtime": 0
+   },
+   {
+    "t": "file_go",
+    "offset": 0
+   },
+   {
+    "t": "file_pull",
+    "id": "f1",
+    "offset": 4096
+   },
+   {
+    "t": "file_info",
+    "id": "f1",
+    "name": "a.pdf",
+    "size": 123,
+    "mime": "application/pdf",
+    "mtime": 0,
+    "offset": 0
+   },
+   {
+    "t": "file_end",
+    "sha256": "ab"
+   },
+   {
+    "t": "file_done",
+    "name": "IMG_1 (2).jpg"
+   },
+   {
+    "t": "file_bad",
+    "reason": "hash"
+   },
+   {
+    "t": "file_cancel",
+    "id": "f1"
+   }
+  ]
+ }
+}
